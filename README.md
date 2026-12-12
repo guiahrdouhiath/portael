@@ -41,11 +41,11 @@ This repository is public to view, not open-source. For my own code and layout, 
 
 ## Что внутри
 
-- `index.html` — страница портала, переключатель `RU` / `EN`, сплеш-текст, вскапываемые блоки на фоне и переход к вкладкам `Вход` / `FAQ`
-- `dirt.png` — блок фона по умолчанию
-- `stone.png`, `coal_ore.png`, `copper_ore.png`, `iron_ore.png`, `diamond_ore.png` — блоки, которые появляются при вскапывании фона
-- `minecraft.ttf` — пиксельный шрифт (Copyright © 2004-2012, BOGDAN Software)
-- `preview.jpg` — динамит и спавн моего сервера Minecraft
+- `index.html` - страница портала, переключатель `RU` / `EN`, сплеш-текст, вскапываемые блоки на фоне и переход к вкладкам `Вход` / `FAQ`
+- `dirt.png` - блок фона по умолчанию
+- `stone.png`, `coal_ore.png`, `copper_ore.png`, `iron_ore.png`, `diamond_ore.png` - блоки, которые появляются при вскапывании фона
+- `minecraft.ttf` - пиксельный шрифт (Copyright © 2004-2012, BOGDAN Software)
+- `preview.jpg` - динамит и спавн моего сервера Minecraft
 
   <img src="./preview.jpg" alt="спавн моего сервера Minecraft" width="360">
 
@@ -64,4 +64,4 @@ This repository is public to view, not open-source. For my own code and layout, 
 
 Текстуры блоков взяты из Minecraft; источник `minecraft.ttf` Copyright © 2004-2012, BOGDAN Software.
 
-Репозиторий открыт для просмотра, но это не open-source. На мой код и вёрстку все права защищены — лицензия на копирование, изменение, распространение или повторное использование не выдаётся.
+Репозиторий открыт для просмотра, но это не open-source. На мой код и вёрстку все права защищены - лицензия на копирование, изменение, распространение или повторное использование не выдаётся.
