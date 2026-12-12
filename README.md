@@ -16,7 +16,7 @@ This repository holds the front-end code taken from my site. It works as a stand
 
 ## Background Easter egg
 
-Tap or click the same background block 3 times to dig it. It turns into stone and stone-based ores: coal, copper, iron, and finally diamond (a toast notification Advancement Made! Diamonds! appears).
+Tap or click the same background block 3 times to dig it. It turns into stone and stone-based ores: coal, copper, iron, and finally diamond (`Advancement Made! Diamonds!` appears).
 
 ## How it works
 
