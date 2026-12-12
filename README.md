@@ -2,7 +2,7 @@
 
 Web portal source for my site: https://sitexyz.pages.dev/
 
-This repository holds the front-end code taken from my site. It works as a standalone Minecraft-styled portal card: `RU` / `EN` toggle, yellow splash text, server preview frame, and a green button (`Open host ->`) that leads to the join page for my Xbox host account (`cepBep4579`, `Join` / `FAQ` tabs). The `FAQ` tab covers tag search (`cepBep4579`), waiting 20s and reopening `Worlds`, supported Bedrock devices (mobile, Windows, consoles), Game Pass, and how the Geyser SMP server is broadcast via `mcxboxbroadcast`.
+This repository holds the front-end code taken from my site. It works as a standalone Minecraft-styled portal card: `RU` / `EN` toggle, yellow splash text, server preview frame, and a green button (`Open host ->`) that leads to the join page for my Xbox host account (`cepBep4579`, `copyable gamertag`, `Add on Xbox button`, `steps`, and `Join` / `FAQ` tabs). The FAQ tab covers tag search (`cepBep4579`), waiting 20s and reopening `Worlds`, supported Bedrock devices (mobile, Windows, consoles), Game Pass, and how the Geyser SMP server is broadcast via `mcxboxbroadcast`.
 
 ## What's inside
 
