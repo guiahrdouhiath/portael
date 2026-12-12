@@ -9,7 +9,7 @@ This repository holds the front-end code taken from my site. It works as a stand
 - `index.html` — portal page, `RU` / `EN` toggle, splash text, diggable background blocks, and navigation to the `Join` / `FAQ` view
 - `dirt.png` — default background block
 - `stone.png`, `coal_ore.png`, `copper_ore.png`, `iron_ore.png`, `diamond_ore.png` — blocks revealed when digging the background
-- `minecraft.ttf` — pixel font (source not remembered)
+- `minecraft.ttf` — pixel font (source Copyright © 2004-2012, BOGDAN Software)
 - `preview.jpg` — TNT and the spawn of my Minecraft server
 
   <img src="./preview.jpg" alt="my Minecraft server spawn" width="360">
@@ -27,7 +27,7 @@ Tap or click the same background block 3 times to dig it. It turns into stone an
 
 ## Assets & rights
 
-Block textures come from Minecraft; the original source of `minecraft.ttf` is unknown.
+Block textures come from Minecraft; the original source of `minecraft.ttf` - Copyright © 2004-2012, BOGDAN Software.
 
 This repository is public to view, not open-source. For my own code and layout, all rights are reserved — no license is granted to copy, modify, redistribute, or reuse them.
 
@@ -44,7 +44,7 @@ This repository is public to view, not open-source. For my own code and layout, 
 - `index.html` — страница портала, переключатель `RU` / `EN`, сплеш-текст, вскапываемые блоки на фоне и переход к вкладкам `Вход` / `FAQ`
 - `dirt.png` — блок фона по умолчанию
 - `stone.png`, `coal_ore.png`, `copper_ore.png`, `iron_ore.png`, `diamond_ore.png` — блоки, которые появляются при вскапывании фона
-- `minecraft.ttf` — пиксельный шрифт (откуда взят, не помню)
+- `minecraft.ttf` — пиксельный шрифт (Copyright © 2004-2012, BOGDAN Software)
 - `preview.jpg` — динамит и спавн моего сервера Minecraft
 
   <img src="./preview.jpg" alt="спавн моего сервера Minecraft" width="360">
@@ -62,6 +62,6 @@ This repository is public to view, not open-source. For my own code and layout, 
 
 ## Ассеты и права
 
-Текстуры блоков взяты из Minecraft; источник `minecraft.ttf` неизвестен.
+Текстуры блоков взяты из Minecraft; источник `minecraft.ttf` Copyright © 2004-2012, BOGDAN Software.
 
 Репозиторий открыт для просмотра, но это не open-source. На мой код и вёрстку все права защищены — лицензия на копирование, изменение, распространение или повторное использование не выдаётся.
